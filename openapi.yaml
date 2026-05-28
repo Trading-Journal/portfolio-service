@@ -1,0 +1,36 @@
+openapi: "3.0.3"
+info:
+  title: "Portfolio Service"
+  version: "1.0.0"
+servers:
+  - url: "http://localhost:8091"
+paths:
+  "/portfolios":
+    get:
+      summary: "/portfolios               List all portfolios"
+      responses:
+        "200":
+          description: OK
+    post:
+      summary: "              Create a portfolio"
+      responses:
+        "200":
+          description: OK
+  "/portfolios/{id}":
+    get:
+      summary: "/portfolios/{id}          Get portfolio by ID"
+      responses:
+        "200":
+          description: OK
+  "/portfolios/{id}/summary":
+    get:
+      summary: "/portfolios/{id}/summary  Portfolio performance summary"
+      responses:
+        "200":
+          description: OK
+  "/portfolios/{id}/positions":
+    get:
+      summary: "/portfolios/{id}/positions Open positions"
+      responses:
+        "200":
+          description: OK
